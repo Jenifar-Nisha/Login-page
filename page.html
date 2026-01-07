@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flipkart Login</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f3f6;
+        }
+
+        .login-container {
+            width: 800px;
+            height: 450px;
+            background-color: white;
+            margin: 100px auto;
+            display: flex;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+            border-radius: 6px;
+        }
+        .left-box {
+            width: 40%;
+            background-color: #2874f0;
+            color: white;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        .left-box img {
+            width: 150px;
+        }
+
+        .left-box p {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        /* Right Section */
+        .right-box {
+            width: 60%;
+            padding: 50px;
+        }
+
+        .right-box h2 {
+            margin-bottom: 10px;
+        }
+
+        .sub-text {
+            color: gray;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .right-box input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: none;
+            border-bottom: 1px solid gray;
+            outline: none;
+            font-size: 14px;
+        }
+
+        .forgot {
+            float: right;
+            font-size: 12px;
+            color: #2874f0;
+            text-decoration: none;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #fb641b;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 30px;
+            font-size: 15px;
+        }
+
+        .signup-btn {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background-color: white;
+            border: 1px solid #2874f0;
+            color: #2874f0;
+            cursor: pointer;
+            font-size: 15px;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="login-container">
+
+    <div class="left-box">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Flipkart_logo.png" alt="Flipkart Logo">
+        <p>Ab har wish hogi poori</p>
+    </div>
+
+    
+    <div class="right-box">
+        <h2>Login</h2>
+        <p class="sub-text">
+            Get access to your Orders, Wishlist and Recommendations
+        </p>
+
+        <input type="text" placeholder="Enter Email/Mobile number">
+        <input type="password" placeholder="Enter Password">
+
+        <a href="#" class="forgot">Forgot?</a>
+
+        <button class="login-btn">Login</button>
+        <button class="signup-btn">Sign up</button>
+    </div>
+
+</div>
+
+</body>
+</html>
